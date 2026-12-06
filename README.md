@@ -27,6 +27,6 @@ tests/          data quality checks
 [WIP] Exploratory and advanced data analysis.
 
 ## Credits
-Built by following **Data With Baraa's tutorial**.
+Built by following **Data With Baraa** tutorial.
 
 [![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
